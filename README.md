@@ -1,7 +1,7 @@
 <!-- ========== BANNER ========== -->
 
 <p align="center">
-  <img src="./assets/pink-banner.jpg" width="100%" alt="Profile Banner" />
+  <img src="./assets/banner.jpg" width="100%"  alt="Profile Banner" />
 </p>
 
 <!-- ========== INTRODUCTION ========== -->
@@ -24,7 +24,7 @@
 ## About Me
 
 - Currently learning: **TypeScript** & **Seyfert**
-- Working on: **Prism Discord Bot**
+- Working on: **Nagomi Discord Bot**
 - Interested in: **Mental Health** & **Psychology**
 
 ---
@@ -34,7 +34,7 @@
 ## Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=typescript,javascript,nodejs,html,css,linux,arch,ubuntu,docker,git,github,vscode,vscodium,discord,spotify" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,nodejs,html,css,linux,ubuntu,docker,git,github,vscode,vscodium,discord,spotify" alt="Technologies" />
 </p>
 
 ---
@@ -53,11 +53,16 @@
 
 **Built with:** HTML, CSS, JavaScript
 
+### [Nagomi Bot ToS & Privacy](https://github.com/mrrias/nagomi-tos-privacy)
+> Terms of service, privacy and documentation for custom bot all in one place.
+
+**Built with:** HTML, CSS, JavaScript
+
 ---
 
 <!-- ========== CONTACT ========== -->
 
-## Connect With Me
+## Contact
 
 <p align="center">
   <a href="https://github.com/mrrias">GitHub</a> •
